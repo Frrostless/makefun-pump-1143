@@ -15,7 +15,7 @@ and
 
 Strategy: confirmed-momentum scalps on pump.fun bonding curves with
 small depth-capped sizing (0.05 SOL tranches, at most 0.15 SOL per coin,
-0.75 SOL total exposure, at most 36 momentum buys in the whole run) and
+0.75 SOL total exposure, at most 24 momentum buys in the whole run) and
 a hard 3% drawdown budget — marked equity at 99% of the starting
 capital stops momentum entries, at 97.2% (or 3% below the equity peak)
 everything is sold. Entries need a measured net inflow of at least
@@ -23,8 +23,8 @@ everything is sold. Entries need a measured net inflow of at least
 buyers on a curve holding at least 15 SOL of real reserve, price within
 2% of the window high after an 18–65% rise, and accelerating flow.
 Winners pyramid only after a further +6% step; exits run on creator
-sells, flow fade, a −5% stop, a trailing stop armed at +5% that exits
-3.5% below the peak, a half take-profit at +12%, and a 300-slot time
+sells, flow fade, a −4% stop, a trailing stop armed at +5% that exits
+3.5% below the peak, a half take-profit at +12%, and a 220-slot time
 stop. Small 0.01 SOL probe round trips on deep curves (at least 30 SOL
 of real reserve, at most two per batch) keep the 20-coin guardrail
 banked. Decisions depend only on the replay stream, so two runs

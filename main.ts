@@ -46,14 +46,14 @@ const TOTAL_CAP = (SOL * 75n) / 100n; // 0.75 SOL (was 1.5)
 const MIN_BUY = SOL / 100n; // 0.01 SOL guardrail round-trip floor
 const BUY_COOLDOWN_SLOTS = 45; // was 30
 const REENTRY_COOLDOWN_SLOTS = 360; // was 240
-const MAX_MOMENTUM_BUYS = 36; // fee discipline: hard cap on momentum orders
+const MAX_MOMENTUM_BUYS = 24; // fee discipline: hard cap on momentum orders
 const MAX_NEW_PER_BATCH = 1; // one fresh coin per batch, no spraying
 
-const STOP_LOSS = -0.05; // was -0.06
+const STOP_LOSS = -0.04; // was -0.06; local replay favoured the tighter cut
 const TRAIL_ARM = 0.05; // trailing exit arms once peak gain reaches +5%
 const TRAIL_GIVEBACK = 0.035; // exit 3.5% below the peak price (was 4%)
 const TAKE_PROFIT = 0.12; // sell half at +12% (was +15%)
-const TIME_STOP_SLOTS = 300; // was 350
+const TIME_STOP_SLOTS = 220; // was 350; stale momentum rarely revives
 const PYRAMID_STEP = 1.06; // next tranche needs +6% over last buy (was +5%)
 const FADE_MIN_HOLD = 100;
 const FADE_NET = -(SOL / 2n); // 20-slot net outflow that ends a stale trade
