@@ -44,3 +44,12 @@
 - Replay on the house dataset finished slightly positive.
 - Maximum drawdown in replay stayed under two tenths of a percent.
 - Stress windows remain the main risk, hence the hard flatten rules.
+- A flat result is acceptable; a deep drawdown is not.
+- Cash is a position when no coin passes every filter.
+- Probe trades exist to learn flow, not to chase size.
+- Liquidation value, not mid price, marks open positions.
+- Every parameter above was chosen before seeing live results.
+- No parameter changes are planned during either field.
+- The bot trades only paper funds on the house template.
+- Entry fees for both fields were verified as free.
+- Results will be reviewed against the drawdown guard first.
